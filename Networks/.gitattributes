@@ -1,0 +1,2 @@
+# Keep the exact bytes, because the engine package is checked by hash
+* -text

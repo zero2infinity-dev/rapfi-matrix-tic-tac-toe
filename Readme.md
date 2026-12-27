@@ -1,3 +1,5 @@
+> This is a copy of [Rapfi](https://github.com/dhbloo/rapfi) for the Matrix Tic-Tac-Toe app. See [matrix-tic-tac-toe/README.md](matrix-tic-tac-toe/README.md) for the exact version and what was changed (2026-12-27).
+
 <div align="center">
   <img src="https://github.com/dhbloo/rapfi/blob/master/Logo.png?raw=true">
   <h3>Rapfi</h3>
